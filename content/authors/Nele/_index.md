@@ -2,9 +2,10 @@
 organizations: []
 superuser: false
 authors:
-  - technician
-title: You as a lab technician
-role: Technician
+  - Nele
+title: Nele Neumann
+role: "technician"
+avatar_filename: photo_nele.jpg
 bio: ""
 interests: []
 social:
@@ -16,6 +17,4 @@ social:
 email: ""
 user_groups:
   - Lab technician
-highlight_name: false
-
 ---
