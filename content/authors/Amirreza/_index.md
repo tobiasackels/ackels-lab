@@ -3,7 +3,7 @@ organizations: []
 superuser: false
 authors:
   - Amirreza
-title: Dr. Amirreza Gholivand
+title: Amirreza Gholivand
 role: "Postdoc"
 avatar_filename: photo_amir.jpg
 bio: ""
@@ -11,10 +11,10 @@ interests: []
 social:
   - display:
       header: false
-    link: Email
-    icon_pack: ai
-    icon: Email
-email: ""
+    link: "mailto:amirreza.gholivand@uni-bonn.de"
+    icon_pack: fas
+    icon: envelope
+email: "amirreza.gholivand@uni-bonn.de"
 user_groups:
-  - Postdoc
+  - Team
 ---

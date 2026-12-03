@@ -11,10 +11,10 @@ interests: []
 social:
   - display:
       header: false
-    link: Email
-    icon_pack: ai
-    icon: Email
-email: ""
+    link: "mailto:dyutika.banerjee@ukbonn.de"
+    icon_pack: fas
+    icon: envelope
+email: "dyutika.banerjee@ukbonn.de"
 user_groups:
-  - PhD students
+  - Team
 ---

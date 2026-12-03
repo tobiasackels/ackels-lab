@@ -20,7 +20,6 @@ hero_media: ""
 {{< figure src="lab_name.png">}}
 
 </div>
-<br>
 
 ---
 
@@ -35,7 +34,6 @@ hero_media: ""
 <!-- We are a newly formed lab and are currently hiring at all levels!  
 See our [open positions](/positions) and [get in touch](/contact) if you are interested in joining us! </div> -->
 
----
 <br>
 
 
@@ -77,45 +75,57 @@ For further reading, please take a look at: [Ackels <em>et al.</em>, 2021](https
 <h1 style="text-align: center;">The PI</h1>
 <br>
 
-<table style='width: 100%' border='0'>
-<tr>
+<div class="pi-section">
 
-<td style='width:30%;'>
-{{< figure src="photo_tobias2.jpg">}}  
-<div style="text-align:center">
+<div class="pi-photo">
+{{< figure src="photo_tobias3.jpg">}}  
 
 ## Prof. Dr. Tobias Ackels    
 University of Bonn, IEECR  
 
 </div>
-</td>
 
-<td style='width:70%;'>
+<div class="pi-bio">
 <font size="3">
-Tobias was born in Germany and has just started to set up his laboratory as a group leader at the Institute for Experimental Epileptology and Cognition Research (IEECR) as part of the University of Bonn Medical Center. He was awarded an ERC Starting Grant for his project “TempCOdE: Temporally complex odor information encoding”.  </font>
+Tobias Ackels is a group leader at the Institute for Experimental Epileptology and Cognition Research (IEECR) at the University Hospital Bonn. His lab investigates how the mammalian brain encodes and processes temporally complex sensory information. His research is supported by an ERC Starting Grant for the project "TempCOdE: Temporally Complex Odour Information Encoding", as well as funding from the German Research Foundation (DFG) and the International Max Planck Research School for Brain and Behavior (IMPRS-BB) in Bonn.  </font>
 <p>
 
 <font size="3">
-Tobias did his postdoc at the Francis Crick Institute in London. He received his Diploma in Biology from RWTH Aachen University, where he also completed his PhD studies in 2015 in the Department of Chemosensation. His doctoral research mainly focused on signalling mechanisms in the olfactory system. Supported by a postdoctoral fellowship from the DFG, he moved to the laboratory of Prof. Andreas Schaefer at the Francis Crick Institute, invigorating his interest in the investigation of how natural sensory stimuli are perceived and processed in the mammalian brain.  </font>
+Tobias received his Diploma in Biology from RWTH Aachen University, where he also completed his PhD in 2015 in the Department of Chemosensation. His doctoral research focused on signaling mechanisms in the olfactory system. He then joined the laboratory of Prof. Andreas Schaefer at the Francis Crick Institute in London as a postdoctoral fellow, supported by a fellowship from the German Research Foundation (DFG). There, he deepened his interest in understanding how natural sensory stimuli are represented and processed in the mammalian brain.  </font>
 <p>
 
 <font size="3">
-His laboratory investigates these mechanisms on the cellular and network level using physiological and behavioral techniques.  </font>
-</tr>
+The Ackels Lab combines physiological, imaging, and behavioural approaches to study neural coding at cellular and network levels, with a particular focus on how temporal stimulus structure shapes perception and behaviour.  </font>
+<p>
+</div>
 
-<table>
-<tr>
- <div style="text-align: center;">
-    <a href="http://ackelslab.com/uploads/CV_Tobias_Ackels.pdf" target="_blank"><i class="ai ai-cv ai-2x"></i></a> &ensp;
-    <a href="https://scholar.google.co.uk/citations?hl=en&user=Wni3Z2gAAAAJ&view_op=list_works&sortby=pubdate" target="_blank"><i class="ai ai-google-scholar ai-2x"></i></a> &ensp;
-    <a href="https://pubmed.ncbi.nlm.nih.gov/?term=ackels+t" target="_blank"><i class="ai ai-pubmed ai-2x"></i></a> &ensp;
-    <a href="https://orcid.org/0000-0002-4964-1162" target="_blank"><i class="ai ai-orcid ai-2x"></i></a> &ensp;
-    <a href="https://twitter.com/tobiasackels" target="_blank"><i class="fa-brands fa-twitter fa-2x"></i></a> &ensp;
-    <a href="mailto:tobias.ackels@ukbonn.de"><i class="fa-solid fa-envelope fa-2x"></i></a> &ensp;
-  </div>
+</div>
 
-</tr>
-</table>
+<div style="text-align: center;">
+  <a href="https://scholar.google.co.uk/citations?hl=en&user=Wni3Z2gAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">
+    <i class="ai ai-google-scholar ai-2x"></i>
+  </a> &ensp;
+
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=ackels+t" target="_blank">
+    <i class="ai ai-pubmed ai-2x"></i>
+  </a> &ensp;
+
+  <a href="https://orcid.org/0000-0002-4964-1162" target="_blank">
+    <i class="ai ai-orcid ai-2x"></i>
+  </a> &ensp;
+
+  <a href="https://bsky.app/profile/tobiasackels.bsky.social" target="_blank" title="Bluesky">
+    <i class="fab fa-bluesky fa-2x"></i>
+  </a> &ensp;
+
+  <a href="mailto:tobias.ackels@ukbonn.de">
+    <i class="fa-solid fa-envelope fa-2x"></i>
+  </a> &ensp;
+
+  <a href="https://www.linkedin.com/in/tobias-ackels-04300a132/" target="_blank">
+    <i class="fab fa-linkedin fa-2x"></i>
+  </a>
+</div>
 
 <!-- <td style='width:30%;padding:0px 0px 30px 0px'>
 <font size="5"><strong>Interests</strong></font><br>
@@ -142,89 +152,30 @@ Drumming
 
 <br>
 
-<!-- Support section -->
-<h1 style="text-align: center;">Support</h1>
+---
 <br>
 
-<table style='width: 100%' border='0'>
-<tr>
+<!-- Support section -->
+<h2 style="text-align: center; margin-bottom: 1.5rem;">Support</h2>
 
-<td style='width:14%;'>
-{{< figure src="logo_erc_sm.png">}}
-</td>
+<div class="support-logos">
 
-<td style='width:18%;'>
-{{< figure src="logo_dfg.png">}}
-<div style="text-align:center">
-</td>
+{{< figure src="logo_erc_new.png" link="https://erc.europa.eu/homepage" target="_blank" alt="European Research Council" >}}
 
-<td style='width:8%;'>
-{{< figure src="logo_modolfor2.png">}}
-<div style="text-align:center">
-</td>
+{{< figure src="logo_dfg.png" link="https://www.dfg.de" target="_blank" alt="German Research Foundation" >}}
 
-<td style='width:15%;'>
-{{< figure src="logo_uk_bonn.png">}}
-<div style="text-align:center">
-</td>
+{{< figure src="logo_modolfor2.png" link="https://www.modolfor.de" target="_blank" alt="FOR 5424: Modulation of Olfaction" >}}
 
-<td style='width:17%;'>
-{{< figure src="logo_ieecr.png">}}
-</td>
+{{< figure src="logo_uk_bonn.png" link="https://www.ukbonn.de/en" target="_blank" alt="University Hospital Bonn" >}}
 
-<td style='width:15%;'>
-{{< figure src="logo_uni_bonn.png">}}
-</td>
+{{< figure src="logo_ieecr.png" link="https://www.ieecr-bonn.de/" target="_blank" alt="IEECR" >}}
 
-<td style='width:19%;'>
-{{< figure src="logo_imprs.png">}}
-</td>
-</tr>
+{{< figure src="logo_uni_bonn.png" link="https://www.uni-bonn.de/" target="_blank" alt="University of Bonn" >}}
 
-<!-- <tr>
-<td style='width:16.5%;'>
-<div style="text-align:center">
+{{< figure src="logo_imprs.png" link="https://imprs-brain-behavior.mpg.de/" target="_blank" alt="IMPRS for Brain and Behavior" >}}
 
-[European Research Council](https://erc.europa.eu/homepage)
-</div></td>
+{{< figure src="logo_ibehave.png" link="https://ibehave.nrw" target="_blank" alt="iBehave" >}}
 
-<td style='width:16.5%;'>
-<div style="text-align:center">
+{{< figure src="logo_paul_ehrlich.png" link="https://www.paul-ehrlich-stiftung.de" target="_blank" alt="Paul Ehrlich Foundation" >}}
 
-[German Research Foundation](https://www.dfg.de)
-</div></td>
-
-<td style='width:16.5%;'>
-<div style="text-align:center">
-
-[FOR 5424: Modulation of Olfaction](https://www.modolfor.de)
-</div></td>
-
-<td style='width:20%;'>
-<div style="text-align:center">
-
-[University Hospital Bonn](https://www.ukbonn.de/en)
 </div>
-</td>
-
-<td style='width:23.5%;'>
-<div style="text-align:center">
-
-[Institute for Experimental Epileptology and Cognition Research](https://www.ieecr-bonn.de/)
-</div>
-</td>
-<td style='width:20%;'>
-<div style="text-align:center">
-
-[University of Bonn](https://www.uni-bonn.de/)
-</div>
-</td>
-
-<td style='width:22%;'>
-<div style="text-align:center">
-
-[IMPRS for Brain and Behavior](https://imprs-brain-behavior.mpg.de/)
-</td>
-</tr> -->
-
-</table>

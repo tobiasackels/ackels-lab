@@ -11,10 +11,10 @@ interests: []
 social:
   - display:
       header: false
-    link: Email
-    icon_pack: ai
-    icon: Email
-email: ""
+    link: "mailto:anantus@uni-bonn.de"
+    icon_pack: fas
+    icon: envelope
+email: "anantus@uni-bonn.de"
 user_groups:
-  - PhD students
+  - Team
 ---

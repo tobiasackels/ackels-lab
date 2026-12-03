@@ -11,10 +11,10 @@ interests: []
 social:
   - display:
       header: false
-    link: Email
-    icon_pack: ai
-    icon: Email
-email: ""
+    link: "mailto:shambhavi.phadnis@uni-bonn.de"
+    icon_pack: fas
+    icon: envelope
+email: "shambhavi.phadnis@uni-bonn.de"
 user_groups:
-  - PhD students
+  - Team
 ---

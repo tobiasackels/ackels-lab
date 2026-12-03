@@ -17,16 +17,12 @@ content:
   # Choose which groups/teams of users to display.
   #   Edit `user_groups` in each user's profile to add them to one or more of these groups.
   user_groups:
-    - Principal Investigator
-    - Postdoc
-    - PhD students
-    - Undergraduates    
-    - Lab technician
+    - Team
     - Alumni
 design:
   show_interests: false
   show_role: true
-  show_social: false
+  show_social: true
   show_bio: false
   show_latest: false
   columns: '2'
@@ -35,32 +31,14 @@ design:
 
 ---
 
-<table style='width: 70%' border='0' align='center'>
-<tr>
+<div class="lab-photos">
 
-<td style='width:15%;'>
-{{< figure src="lab_nov2024.jpg">}}
-</td>
+{{< figure src="lab_nov2024.jpg" >}}
 
-<td style='width:12%;'>
-{{< figure src="lab_aug2024.jpg">}}
-<div style="text-align:center">
-</td>
-</table>
+{{< figure src="lab_aug2024.jpg" >}}
 
-<!-- <table style='width: 50%' border='0'>
-<tr>
- <td>
-<td style='width:100%;'>
-<p style="text-align: left">
-{{< figure src="lab_nov2024.jpg">}}
-</p>
-</td>
+{{< figure src="lab_xmas2024.jpg" >}}
 
-<p style="text-align: right">
-{{< figure src="lab_aug2024.jpg">}}
-</p>
-</td>
+{{< figure src="lab_karneval2025.jpg" >}}
 
-</tr>
-</table> -->
+</div>

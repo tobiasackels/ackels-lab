@@ -9,12 +9,12 @@ avatar_filename: photo_neelam.jpg
 bio: ""
 interests: []
 social:
-  - display:
-      header: false
-    link: Email
-    icon_pack: ai
-    icon: Email
+  # - display:
+  #     header: false
+  #   link: "mailto:"
+  #   icon_pack: fas
+  #   icon: envelope
 email: ""
 user_groups:
-  - Undergraduates
+  - Alumni
 ---
