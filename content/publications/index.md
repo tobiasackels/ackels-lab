@@ -49,7 +49,8 @@ design:
 <div class="pub-authors">Tootoonian S., Yang Y., Schaefer A.T. and <strong>Ackels T.</strong></div>
 <div class="pub-venue">Current Biology (2026)</div>
 <div class="pub-links">
-  <a class="link-doi" href="https://doi.org/10.1016/j.cub.2026.11.010">DOI</a>
+  <a class="link-doi" href="https://doi.org/10.1016/j.cub.2026.11.010">DOI</a>  
+  <a class="link-pubmed" href="https://pubmed.ncbi.nlm.nih.gov/43118927/">PubMed</a>
 </div>
 </div>
 
