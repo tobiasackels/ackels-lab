@@ -41,6 +41,28 @@ design:
 <!-- ## All Publications -->
 
 <!-- ============================================================ -->
+<div class="pub-year">2026</div>
+<!-- ============================================================ -->
+
+<div class="pub-card">
+<div class="pub-title"><a href="https://doi.org/10.1016/j.cub.2026.11.010">Decorrelation by gain control in the mouse olfactory bulb</a></div>
+<div class="pub-authors">Tootoonian S., Yang Y., Schaefer A.T. and <strong>Ackels T.</strong></div>
+<div class="pub-venue">Current Biology (2026)</div>
+<div class="pub-links">
+  <a class="link-doi" href="https://doi.org/10.1016/j.cub.2026.11.010">DOI</a>
+</div>
+</div>
+
+<div class="pub-card">
+<div class="pub-title"><a href="https://doi.org/10.64898/2026.11.16.766961">Whole-bulb LSFEM enables automated reconstruction and quantitative spatial mapping of thousands of olfactory glomeruli</a></div>
+<div class="pub-authors">Rodriguez-Gatica J.E., Jayakumar J.I., Gnanasekar S.I., Mohammadi A., Roos D., <strong>Ackels T.</strong>, Rothermel M. and Schwarz M.K.</div>
+<div class="pub-venue">bioRxiv (2026)</div>
+<div class="pub-links">
+  <a class="link-doi" href="https://doi.org/10.64898/2026.11.16.766961">DOI</a>
+</div>
+</div>
+
+<!-- ============================================================ -->
 <div class="pub-year">2025</div>
 <!-- ============================================================ -->
 
@@ -340,4 +362,3 @@ document.querySelectorAll('.pub-card a, .pub-links a, .pub-title a').forEach(fun
   a.setAttribute('rel', 'noopener noreferrer');
 });
 </script>
-
